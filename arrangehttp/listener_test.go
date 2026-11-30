@@ -10,9 +10,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/stretchr/testify/suite"
 	"github.com/rdkcentral/arrange/arrangetest"
 	"github.com/rdkcentral/arrange/arrangetls"
+	"github.com/stretchr/testify/suite"
 )
 
 type ListenerSuite struct {
