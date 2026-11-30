@@ -10,7 +10,7 @@ import (
 	"time"
 
 	"github.com/stretchr/testify/suite"
-	"github.com/xmidt-org/arrange/arrangetest"
+	"github.com/rdkcentral/arrange/arrangetest"
 	"go.uber.org/fx"
 )
 

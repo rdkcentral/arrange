@@ -11,8 +11,8 @@ import (
 	"time"
 
 	"github.com/stretchr/testify/suite"
-	"github.com/xmidt-org/arrange/arrangetest"
-	"github.com/xmidt-org/arrange/arrangetls"
+	"github.com/rdkcentral/arrange/arrangetest"
+	"github.com/rdkcentral/arrange/arrangetls"
 )
 
 type ListenerSuite struct {

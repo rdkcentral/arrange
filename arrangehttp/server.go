@@ -10,8 +10,8 @@ import (
 	"net"
 	"net/http"
 
-	"github.com/xmidt-org/arrange"
-	"github.com/xmidt-org/arrange/internal/arrangereflect"
+	"github.com/rdkcentral/arrange"
+	"github.com/rdkcentral/arrange/internal/arrangereflect"
 	"go.uber.org/fx"
 	"go.uber.org/multierr"
 )

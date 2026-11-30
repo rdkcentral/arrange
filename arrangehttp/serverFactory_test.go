@@ -12,7 +12,7 @@ import (
 	"time"
 
 	"github.com/stretchr/testify/suite"
-	"github.com/xmidt-org/arrange/arrangetls"
+	"github.com/rdkcentral/arrange/arrangetls"
 )
 
 type ServerConfigSuite struct {

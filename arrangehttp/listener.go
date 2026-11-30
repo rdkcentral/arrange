@@ -9,7 +9,7 @@ import (
 	"net"
 	"net/http"
 
-	"github.com/xmidt-org/arrange/internal/arrangereflect"
+	"github.com/rdkcentral/arrange/internal/arrangereflect"
 )
 
 // ListenerMiddleware represents a strategy for decorating net.Listener instances.
