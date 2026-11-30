@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
+	"github.com/rdkcentral/arrange/arrangetest"
 	"github.com/stretchr/testify/suite"
-	"github.com/xmidt-org/arrange/arrangetest"
 	"go.uber.org/fx"
 )
 

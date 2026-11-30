@@ -1,4 +1,4 @@
-module github.com/xmidt-org/arrange
+module github.com/rdkcentral/arrange
 
 go 1.24
 

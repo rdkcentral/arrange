@@ -9,7 +9,7 @@ import (
 	"net"
 	"net/http"
 
-	"github.com/xmidt-org/arrange/internal/arrangereflect"
+	"github.com/rdkcentral/arrange/internal/arrangereflect"
 )
 
 // ConnState returns a server option that sets or replaces the http.Server.ConnState function.

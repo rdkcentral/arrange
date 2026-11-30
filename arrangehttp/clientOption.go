@@ -6,7 +6,7 @@ package arrangehttp
 import (
 	"net/http"
 
-	"github.com/xmidt-org/arrange/internal/arrangereflect"
+	"github.com/rdkcentral/arrange/internal/arrangereflect"
 )
 
 // ClientMiddleware returns a ClientOption that applies the given middleware

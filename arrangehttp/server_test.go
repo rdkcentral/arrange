@@ -11,9 +11,9 @@ import (
 	"testing"
 	"time"
 
+	"github.com/rdkcentral/arrange"
+	"github.com/rdkcentral/arrange/arrangetest"
 	"github.com/stretchr/testify/suite"
-	"github.com/xmidt-org/arrange"
-	"github.com/xmidt-org/arrange/arrangetest"
 	"github.com/xmidt-org/httpaux"
 	"go.uber.org/fx"
 )

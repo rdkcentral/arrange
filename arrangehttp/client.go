@@ -7,7 +7,7 @@ import (
 	"errors"
 	"net/http"
 
-	"github.com/xmidt-org/arrange"
+	"github.com/rdkcentral/arrange"
 	"go.uber.org/fx"
 )
 

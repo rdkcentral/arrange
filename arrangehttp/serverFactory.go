@@ -9,8 +9,8 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/xmidt-org/arrange/arrangetls"
-	"github.com/xmidt-org/arrange/internal/arrangereflect"
+	"github.com/rdkcentral/arrange/arrangetls"
+	"github.com/rdkcentral/arrange/internal/arrangereflect"
 	"github.com/xmidt-org/httpaux"
 	"github.com/xmidt-org/httpaux/server"
 )
