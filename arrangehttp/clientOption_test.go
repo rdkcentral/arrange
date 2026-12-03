@@ -8,8 +8,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
+	"github.com/rdkcentral/httpaux/roundtrip"
 	"github.com/stretchr/testify/suite"
-	"github.com/xmidt-org/httpaux/roundtrip"
 )
 
 type ClientOptionSuite struct {

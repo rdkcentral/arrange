@@ -9,8 +9,8 @@ import (
 
 	"github.com/rdkcentral/arrange/arrangetls"
 	"github.com/rdkcentral/arrange/internal/arrangereflect"
-	"github.com/xmidt-org/httpaux"
-	"github.com/xmidt-org/httpaux/roundtrip"
+	"github.com/rdkcentral/httpaux"
+	"github.com/rdkcentral/httpaux/roundtrip"
 )
 
 // ClientFactory is the interface implemented by unmarshaled configuration objects
