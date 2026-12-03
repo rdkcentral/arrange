@@ -13,8 +13,8 @@ import (
 
 	"github.com/rdkcentral/arrange"
 	"github.com/rdkcentral/arrange/arrangetest"
+	"github.com/rdkcentral/httpaux"
 	"github.com/stretchr/testify/suite"
-	"github.com/xmidt-org/httpaux"
 	"go.uber.org/fx"
 )
 

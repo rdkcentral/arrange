@@ -10,8 +10,8 @@ import (
 	"time"
 
 	"github.com/rdkcentral/arrange"
+	"github.com/rdkcentral/httpaux/httpmock"
 	"github.com/stretchr/testify/suite"
-	"github.com/xmidt-org/httpaux/httpmock"
 	"go.uber.org/fx"
 	"go.uber.org/fx/fxevent"
 	"go.uber.org/fx/fxtest"

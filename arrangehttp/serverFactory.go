@@ -11,8 +11,8 @@ import (
 
 	"github.com/rdkcentral/arrange/arrangetls"
 	"github.com/rdkcentral/arrange/internal/arrangereflect"
-	"github.com/xmidt-org/httpaux"
-	"github.com/xmidt-org/httpaux/server"
+	"github.com/rdkcentral/httpaux"
+	"github.com/rdkcentral/httpaux/server"
 )
 
 // ServerFactory is the strategy for instantiating an *http.Server and an associated net.Listener.

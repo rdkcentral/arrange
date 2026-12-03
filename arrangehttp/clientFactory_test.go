@@ -11,8 +11,8 @@ import (
 	"time"
 
 	"github.com/rdkcentral/arrange/arrangetls"
+	"github.com/rdkcentral/httpaux/httpmock"
 	"github.com/stretchr/testify/suite"
-	"github.com/xmidt-org/httpaux/httpmock"
 )
 
 type ClientConfigSuite struct {
